@@ -1,0 +1,17 @@
+diff --git a/node_modules/react-native-screens/ios/tabs/host/RNSTabsHostComponentView.mm b/node_modules/react-native-screens/ios/tabs/host/RNSTabsHostComponentView.mm
+index 69bd2fc..19043ac 100644
+--- a/node_modules/react-native-screens/ios/tabs/host/RNSTabsHostComponentView.mm
++++ b/node_modules/react-native-screens/ios/tabs/host/RNSTabsHostComponentView.mm
+@@ -129,6 +129,12 @@ - (void)invalidateImpl
+ - (void)didMoveToWindow
+ {
+   if (self.window != nil && _controller.parentViewController == nil) {
++    // iPhone Duo (iOS 27): when the tab bar controller is added while the device is
++    // unfolded, the vertical tab bar does not appear unless the controller's view
++    // already has a frame. Give it one before it is added.
++    // https://developer.apple.com/forums/thread/852478
++    CGRect initialFrame = CGRectIsEmpty(self.bounds) ? self.window.bounds : self.bounds;
++    _controller.view.frame = initialFrame;
+     BOOL mountResult = [RNSContainerHelpers addChildViewController:_controller
+                                           toViewControllerManaging:self.reactSuperview
+                                                  withContainerView:self];
