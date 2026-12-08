@@ -1912,7 +1912,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - WorlderDuo (0.1.0):
+  - WorlderDuo (0.1.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2236,7 +2236,7 @@ SPEC CHECKSUMS:
   React-bridging: 0e1c697882aa7ce4bb2ef414a8ea4e912345f1b1
   React-callinvoker: 849a495318bab76cb6b391bebaf0d66e40e916e1
   React-Core: 29bee4599038799596311247209b0d44352db311
-  React-Core-prebuilt: dbd0bf94bbe1a1714bd4e27bc4f1bf33c02bb7b3
+  React-Core-prebuilt: 6d54f52ab5491f5c294aceb9615ec97ad179415c
   React-CoreModules: f7f7b0ac1a514b62d16786922b288d70885fcd88
   React-cxxreact: b7fda6d3fbf65c268189db094c926603b3d63ad0
   React-cxxstableapi: 7019410c5d74d0a60cae97b5a636cd42017370a3
@@ -2307,7 +2307,7 @@ SPEC CHECKSUMS:
   RNScreens: a56a0eca6efd7175da435cdef59aa45bfeb244ed
   SocketRocket: d57b1af80c029e12a75cd9b218287c67381e4593
   Unistyles: c5b2ce148b2e25ff04c908dda4f38738367ce44b
-  WorlderDuo: 1a01247987e6edc695b201e6645185689e024fef
+  WorlderDuo: 272415a0af5a6d6978dbbaa1eed1e9f7a0964ac0
   Yoga: 58b502c52b14ad3c4468805d461fc37d275c2a42
 
 PODFILE CHECKSUM: ae77de48ce40e145c9804615bc56d94d0ed8de41
